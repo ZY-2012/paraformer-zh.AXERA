@@ -1,0 +1,83 @@
+{
+  "input": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/export/onnx/encoder_T300.onnx",
+  "output_dir": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/release/ax8860_npu4",
+  "output_name": "encoder_T300.axmodel",
+  "work_dir": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/release/ax8860_npu4/work/encoder",
+  "model_type": "ONNX",
+  "target_hardware": "AX8860",
+  "npu_mode": "NPU4",
+  "input_shapes": "speech:1x300x560;mask3d:1x300x1;mask4d:1x1x1x300",
+  "onnx_opt": {
+    "disable_onnx_optimization": false,
+    "enable_onnxsim": true,
+    "model_check": true
+  },
+  "quant": {
+    "calibration_method": "MinMax",
+    "input_configs": [
+      {
+        "tensor_name": "speech",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/calib/packed/encoder/speech.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "mask3d",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/calib/packed/encoder/mask3d.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "mask4d",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/calib/packed/encoder/mask4d.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      }
+    ],
+    "layer_configs": [
+      {
+        "start_tensor_names": [
+          "DEFAULT"
+        ],
+        "end_tensor_names": [
+          "DEFAULT"
+        ],
+        "data_type": "U16",
+        "weight_data_type": "S8",
+        "output_data_type": "FP32"
+      }
+    ],
+    "highest_mix_precision": false,
+    "enable_smooth_quant": true,
+    "precision_analysis": false
+  },
+  "input_processors": [
+    {
+      "tensor_name": "speech",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "mask3d",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "mask4d",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    }
+  ],
+  "compiler": {
+    "check": 0
+  }
+}

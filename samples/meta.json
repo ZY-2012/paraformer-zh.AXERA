@@ -1,0 +1,50 @@
+[
+ {
+  "file": "sample00.wav",
+  "dur": 5.03,
+  "text": "高力国际华南区咨询服务部董事陈厚桥认为",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB1302/SSB13020420.wav"
+ },
+ {
+  "file": "sample01.wav",
+  "dur": 6.33,
+  "text": "妻子网购被骗五万元丈夫冷静分析五步寻回",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB1253/SSB12530342.wav"
+ },
+ {
+  "file": "sample02.wav",
+  "dur": 3.39,
+  "text": "男孩终究被及时竟救治",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB0299/SSB02990291.wav"
+ },
+ {
+  "file": "sample03.wav",
+  "dur": 4.4,
+  "text": "而且在规划这件工作的过程中",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB0395/SSB03950055.wav"
+ },
+ {
+  "file": "sample04.wav",
+  "dur": 7.99,
+  "text": "但美国宪法并不允许通过多数票决剥夺公民的权利",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB1131/SSB11310405.wav"
+ },
+ {
+  "file": "sample05.wav",
+  "dur": 2.91,
+  "text": "它还有脸部表情识别能力",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB0723/SSB07230422.wav"
+ },
+ {
+  "file": "sample06.wav",
+  "dur": 4.93,
+  "text": "这些教练员能够理解中外运动员之间的差距",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB0599/SSB05990161.wav"
+ },
+ {
+  "file": "sample07.wav",
+  "dur": 6.19,
+  "text": "中国短道队今年的世界杯比赛依然以练兵为主",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB0871/SSB08710385.wav"
+ }
+]

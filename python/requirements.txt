@@ -1,0 +1,3 @@
+numpy
+kaldi-native-fbank
+axengine  # AX650: pip/预装；AX8860: 见 runtime/ax8860

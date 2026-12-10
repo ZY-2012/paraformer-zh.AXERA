@@ -1,0 +1,42 @@
+{
+  "framework": "axera",
+  "task": "auto-speech-recognition",
+  "model": "paraformer-zh",
+  "mode": "non-streaming",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "sample_rate": 16000,
+  "max_audio_seconds": 18,
+  "frontend": {
+    "type": "kaldi-fbank",
+    "n_mels": 80,
+    "frame_length_ms": 25,
+    "frame_shift_ms": 10,
+    "lfr_m": 7,
+    "lfr_n": 6,
+    "cmvn": "models/assets/am.mvn",
+    "dither": 0
+  },
+  "tokenizer": "models/assets/tokens.json",
+  "variants": {
+    "ax650_npu3": {
+      "target": "AX650",
+      "npu_mode": "NPU3",
+      "pulsar2": "8.0"
+    },
+    "ax8860_npu4": {
+      "target": "AX8860",
+      "npu_mode": "NPU4",
+      "pulsar2": "8.0"
+    }
+  },
+  "runtimes": {
+    "python": "python/run_asr.py",
+    "cpp": {
+      "ax650": "bin/paraformer_ax650",
+      "ax8860": "bin/paraformer_ax8860"
+    }
+  }
+}

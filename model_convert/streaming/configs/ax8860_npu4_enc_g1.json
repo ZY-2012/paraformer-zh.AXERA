@@ -1,0 +1,335 @@
+{
+  "input": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/split_onnx/encoder_g1.onnx",
+  "output_dir": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/release/stream2/ax8860_npu4",
+  "output_name": "encoder_g1.axmodel",
+  "work_dir": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/release/stream2/ax8860_npu4/work_enc_g1",
+  "model_type": "ONNX",
+  "target_hardware": "AX8860",
+  "npu_mode": "NPU4",
+  "input_shapes": "hidden:1x15x512;in_cache_0:1x4x20x128;in_cache_1:1x4x20x128;in_cache_2:1x4x20x128;in_cache_3:1x4x20x128;in_cache_4:1x4x20x128;in_cache_5:1x4x20x128;in_cache_6:1x4x20x128;in_cache_7:1x4x20x128;in_cache_8:1x4x20x128;in_cache_9:1x4x20x128;in_cache_10:1x4x20x128;in_cache_11:1x4x20x128;in_cache_12:1x4x20x128;in_cache_13:1x4x20x128;in_cache_14:1x4x20x128;in_cache_15:1x4x20x128;in_cache_16:1x4x20x128;in_cache_17:1x4x20x128;in_cache_18:1x4x20x128;in_cache_19:1x4x20x128",
+  "onnx_opt": {
+    "disable_onnx_optimization": false,
+    "enable_onnxsim": true,
+    "model_check": true
+  },
+  "quant": {
+    "calibration_method": "MinMax",
+    "input_configs": [
+      {
+        "tensor_name": "hidden",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/hidden.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_0",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_0.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_1",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_1.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_2",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_2.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_3",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_3.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_4",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_4.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_5",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_5.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_6",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_6.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_7",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_7.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_8",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_8.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_9",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_9.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_10",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_10.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_11",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_11.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_12",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_12.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_13",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_13.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_14",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_14.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_15",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_15.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_16",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_16.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_17",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_17.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_18",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_18.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      },
+      {
+        "tensor_name": "in_cache_19",
+        "calibration_dataset": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/paraformer_quant/stream2/calib_split/packed/g1/in_cache_19.tar.gz",
+        "calibration_format": "Numpy",
+        "calibration_size": 12,
+        "calibration_mean": [],
+        "calibration_std": []
+      }
+    ],
+    "layer_configs": [
+      {
+        "start_tensor_names": [
+          "DEFAULT"
+        ],
+        "end_tensor_names": [
+          "DEFAULT"
+        ],
+        "data_type": "U16",
+        "weight_data_type": "S8",
+        "output_data_type": "FP32"
+      }
+    ],
+    "highest_mix_precision": false,
+    "enable_smooth_quant": true,
+    "precision_analysis": false
+  },
+  "input_processors": [
+    {
+      "tensor_name": "hidden",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_0",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_1",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_2",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_3",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_4",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_5",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_6",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_7",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_8",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_9",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_10",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_11",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_12",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_13",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_14",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_15",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_16",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_17",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_18",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    },
+    {
+      "tensor_name": "in_cache_19",
+      "tensor_layout": "NCHW",
+      "src_dtype": "FP32",
+      "src_layout": "NCHW"
+    }
+  ],
+  "compiler": {
+    "check": 0
+  }
+}

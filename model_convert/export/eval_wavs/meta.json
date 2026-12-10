@@ -1,0 +1,62 @@
+[
+ {
+  "file": "eval00.wav",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/ASR_quant/Checkpoints/paraformer-zh/example/asr_example.wav",
+  "dur": 13.05,
+  "text": ""
+ },
+ {
+  "file": "eval01.wav",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB0599/SSB05990087.wav",
+  "dur": 3.15,
+  "text": "哈医大三院经纬医院"
+ },
+ {
+  "file": "eval02.wav",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB0778/SSB07780390.wav",
+  "dur": 3.37,
+  "text": "电线杆与铁路线并排延伸"
+ },
+ {
+  "file": "eval03.wav",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB0012/SSB00120376.wav",
+  "dur": 3.2,
+  "text": "一万五千五百四十五"
+ },
+ {
+  "file": "eval04.wav",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB1935/SSB19350190.wav",
+  "dur": 4.95,
+  "text": "十七家可办理个人人民币存款业务"
+ },
+ {
+  "file": "eval05.wav",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB0666/SSB06660425.wav",
+  "dur": 4.12,
+  "text": "但是塔利班相比较而言还好些"
+ },
+ {
+  "file": "eval06.wav",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB1593/SSB15930356.wav",
+  "dur": 3.15,
+  "text": "乡村类型电视剧有什么"
+ },
+ {
+  "file": "eval07.wav",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB1383/SSB13830284.wav",
+  "dur": 4.21,
+  "text": "上海宝鸟纺织科技有限公司"
+ },
+ {
+  "file": "eval08.wav",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB0919/SSB09190043.wav",
+  "dur": 3.04,
+  "text": "这是一个时髦的城市"
+ },
+ {
+  "file": "eval09.wav",
+  "src": "/ai_data/AX615/hy/workspace/TTS_Train/TTS_Data/AISHELL-3-full/aishell3_16k/aishell3_16khz/SSB1452/SSB14520426.wav",
+  "dur": 3.47,
+  "text": "排查工作仍在紧张进行中"
+ }
+]
